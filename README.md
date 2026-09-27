@@ -5,7 +5,13 @@ AI & Data Science Undergraduate | Data Analytics & AI Enthusiast
 </h3>
 
 <p align="center">
-Passionate about building data-driven solutions, AI-powered applications, and analytics systems.
+Building data-driven solutions, AI-powered applications, and analytics systems.
+</p>
+
+<p align="center">
+  💼 <a href="https://www.linkedin.com/in/bhoomika11">LinkedIn</a> •
+  🌟 <a href="https://cosmic-coder-portfolio.vercel.app/">Portfolio</a> •
+  🤝 <a href="mailto:bhoomika8912@gmail.com">Let's Connect</a>
 </p>
 
 ---
@@ -14,22 +20,26 @@ Passionate about building data-driven solutions, AI-powered applications, and an
 
 🎓 B.Sc. (Hons. with Research) Computer Science – AI & Data Science
 
-📊 Interested in Data Science, Machine Learning, NLP, Generative AI, and Analytics
-
 🏢 Internship Experience:
 - Airports Authority of India (AI & Data Analytics Intern)
 - Microsoft AI & Azure Virtual Internship
 - Code Alpha (AI Intern)
 - Classic Webcity (Web Development Intern)
 
+📊 Interested in:
+- Data Science
+- Machine Learning
+- NLP
+- Generative AI
+- Data Analytics
+
 🌱 Currently Learning:
 - Machine Learning & Deep Learning
+- Generative AI & AI Agents
 - Data Analytics & Visualization
-- Generative AI
 - Data Structures & Algorithms (DSA)
 
-🎯 Career Goal:
-To build impactful AI and data-driven solutions while growing as a Data Scientist / AI Engineer.
+🎯 Aspiring Data Scientist / AI Engineer passionate about solving real-world problems through AI and analytics.
 
 ---
 
@@ -41,19 +51,25 @@ To build impactful AI and data-driven solutions while growing as a Data Scientis
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 ### Data Science & AI
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn)
-![NLP](https://img.shields.io/badge/NLP-FF6F00?style=for-the-badge)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-1E88E5?style=for-the-badge)
 ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-E53935?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-FF6F00?style=for-the-badge)
 ![LLMs](https://img.shields.io/badge/LLMs-6A1B9A?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-00897B?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-7B1FA2?style=for-the-badge)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge)
+![DSA](https://img.shields.io/badge/DSA-4285F4?style=for-the-badge)
 
 ### Data Analytics
 
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
@@ -65,7 +81,10 @@ To build impactful AI and data-driven solutions while growing as a Data Scientis
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit)
-![REST API](https://img.shields.io/badge/REST_API-FF6F00?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss)
 
 ### Databases & Cloud
 
@@ -80,7 +99,6 @@ To build impactful AI and data-driven solutions while growing as a Data Scientis
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium)
-![DSA](https://img.shields.io/badge/DSA-4285F4?style=for-the-badge)
 
 ---
 
@@ -114,9 +132,9 @@ To build impactful AI and data-driven solutions while growing as a Data Scientis
 
 💼 LinkedIn: www.linkedin.com/in/bhoomika11
 
-📧 Email: bhoomika8912@gmail.com
+🌐 Portfolio: https://cosmic-coder-portfolio.vercel.app/
 
-💻 GitHub: github.com/Bhoomika-git11
+📧 Email: bhoomika8912@gmail.com
 
 ---
 
