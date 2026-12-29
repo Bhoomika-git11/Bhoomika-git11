@@ -1,6 +1,7 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&text=BHOOMIKA%20TAKKAR&fontSize=48&fontColor=EAFBFF&stroke=7C3AED&strokeWidth=2&color=0:080B1A,45:171044,100:063B4A&animation=fadeIn&desc=AI%20%26%20DATA%20SCIENCE%20%7C%20BUILDING%20WITH%20PURPOSE&descSize=14&descAlignY=75"/>
+<h1>BHOOMIKA TAKKAR</h1>
+<p><b>AI &amp; DATA SCIENCE | BUILDING WITH PURPOSE</b></p>
 
 <a href="https://readme-typing-svg.demolab.com">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=700&color=67E8F9&center=true&vCenter=true&width=700&lines=I+turn+data+into+decisions.;I+build+AI-powered+applications.;I+love+learning+by+building.;Curious+mind.+Practical+projects.+Continuous+growth."/>
@@ -208,6 +209,5 @@ Open to meaningful conversations, learning opportunities and collaborations in:
 
 *Curiosity starts it. Consistency builds it.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:063B4A,50:171044,100:080B1A&height=120&section=footer"/>
 
 </div>
