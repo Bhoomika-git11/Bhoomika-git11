@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&text=BHOOMIKA%20TAKKAR&fontSize=48&fontColor=EAFBFF&stroke=7C3AED&strokeWidth=2&color=0:080B1A,45:171044,100:063B4A&animation=fadeIn&desc=AI%20%26%20DATA%20SCIENCE%20%7C%20BUILDING%20WITH%20PURPOSE&descSize=14&descAlignY=75"/>
@@ -161,23 +160,7 @@ Explore my other experiments and builds across AI, data and application developm
 
 ---
 
-## 06 / GITHUB, IN MOTION
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Bhoomika-git11&show_icons=true&hide_border=true&bg_color=0B1020&title_color=67E8F9&icon_color=A78BFA&text_color=CBD5E1&rank_icon=github"/>
-
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Bhoomika-git11&hide_border=true&background=0B1020&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9&sideLabels=CBD5E1&dates=94A3B8"/>
-
-<br/><br/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhoomika-git11&layout=compact&hide_border=true&bg_color=0B1020&title_color=67E8F9&text_color=CBD5E1"/>
-
-</div>
-
----
-
-## 07 / CONTRIBUTION TRAIL
+## 06 / CONTRIBUTION TRAIL
 
 <div align="center">
 
@@ -187,7 +170,7 @@ Explore my other experiments and builds across AI, data and application developm
 
 ---
 
-## 08 / 3D CONTRIBUTION GRAPH
+## 07 / 3D CONTRIBUTION GRAPH
 
 <div align="center">
 
@@ -197,7 +180,7 @@ Explore my other experiments and builds across AI, data and application developm
 
 ---
 
-## 09 / BEYOND THE REPOSITORIES
+## 08 / BEYOND THE REPOSITORIES
 
 I'm interested in:
 
